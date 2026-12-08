@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Ryan Smith's Portfolio - Publications</title>
+        <link rel="stylesheet" href="main.css">
+        <link rel="stylesheet" href="https://use.typekit.net/rgz6mtq.css">
+        <link rel="icon" type="image/jpg" href="portfolio-img/myicon.jpg">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="style.css" />
+        
+    </head>
+
+    <body class="pub">
+       
+        <div class="navbar">
+            <a class="work" href="contact.html">CONTACT ME</a>
+            <a class="work" href="other-works.html">OTHER WORK</a>
+            <a class="work" href="websites.html">WEBSITES</a>
+            <a class="work" href="publications.html">PUBLICATIONS</a>
+            <a class="work" href="posters.html">POSTERS</a>
+            <a class="name" href="index.html">RCS</a>
+        </div>
+
+        <div class="marquee-container">
+            <div class="marquee-content">
+                <span>OTHER WORK</span>
+                <span>OTHER WORK</span>                
+                <span>OTHER WORK</span>
+                <span>OTHER WORK</span>
+                <span>OTHER WORK</span>
+                <span>OTHER WORK</span>                
+                <span>OTHER WORK</span>
+                <span>OTHER WORK</span>
+                <span>OTHER WORK</span>
+                <span>OTHER WORK</span>                
+                <span>OTHER WORK</span>
+                <span>OTHER WORK</span>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="top">
+                <div class="cover-column descriptions2">
+                    <img src="portfolio-img/star.png" onclick="openModal();currentSlide(1)" class="hover-shadow ">
+                </div>
+
+                <div class="cover-column descriptions2">
+                    <div class="toptext-column ">
+                        <div class="hello">STAR BABIES - 2026</div>
+                        <div class="ryan"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="column document">
+                <img src="portfolio-img/star1.jpg" onclick="openModal();currentSlide(2)" class="hover-shadow">
+            </div>
+            <div class="column document">
+                <img src="portfolio-img/star2.jpg" onclick="openModal();currentSlide(3)" class="hover-shadow">
+            </div>
+            <div class="column document">
+                <img src="portfolio-img/star3.jpg" onclick="openModal();currentSlide(4)" class="hover-shadow">
+            </div>
+            <div class="column document">
+                <img src="portfolio-img/star4.jpg" onclick="openModal();currentSlide(5)" class="hover-shadow">
+            </div>
+            <div class="column document">
+                <img src="portfolio-img/star5.jpg" onclick="openModal();currentSlide(6)" class="hover-shadow">
+            </div>
+            <div class="column document">
+                <img src="portfolio-img/star6.jpg" onclick="openModal();currentSlide(7)" class="hover-shadow effects">
+            </div>
+        </div>
+
+        <div id="myModal" class="modal">
+            <span class="close cursor" onclick="closeModal()">&times;</span>
+            <div class="modal-content">
+
+                <div class="mySlides">
+                <img class="feather" src="portfolio-img/star.png">
+                </div>
+
+                <div class="mySlides">
+                <img class="helvetica" src="portfolio-img/star1.jpg">
+                </div>
+
+                <div class="mySlides">
+                <img class="helvetica" src="portfolio-img/star2.jpg">
+                </div>
+
+                <div class="mySlides">
+                <img class="helvetica" src="portfolio-img/star3.jpg">
+                </div>
+
+                <div class="mySlides">
+                <img class="helvetica" src="portfolio-img/star4.jpg">
+                </div>
+
+                <div class="mySlides">
+                <img class="helvetica" src="portfolio-img/star5.jpg">
+                </div>
+
+                <div class="mySlides">
+                <img class="feather" src="portfolio-img/star6.jpg">
+                </div>
+
+                <!-- Next/previous controls -->
+                <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+                <a class="next" onclick="plusSlides(1)">&#10095;</a>
+
+            </div>
+        </div>
+
+        
+        <script src="jquery-3.7.1.min.js"></script>
+    
+        <script src="jquery-ui.min.js"></script>
+        
+        <script src="main.js"></script>
+
+        <script>
+            // Open the Modal
+            function openModal() {
+            document.getElementById("myModal").style.display = "block";
+            }
+
+            // Close the Modal
+            function closeModal() {
+            document.getElementById("myModal").style.display = "none";
+            }
+
+            var slideIndex = 1;
+            showSlides(slideIndex);
+
+            // Next/previous controls
+            function plusSlides(n) {
+            showSlides(slideIndex += n);
+            }
+
+            // Thumbnail image controls
+            function currentSlide(n) {
+            showSlides(slideIndex = n);
+            }
+
+            function showSlides(n) {
+            var i;
+            var slides = document.getElementsByClassName("mySlides");
+            var dots = document.getElementsByClassName("demo");
+            var captionText = document.getElementById("caption");
+            if (n > slides.length) {slideIndex = 1}
+            if (n < 1) {slideIndex = slides.length}
+            for (i = 0; i < slides.length; i++) {
+                slides[i].style.display = "none";
+            }
+            for (i = 0; i < dots.length; i++) {
+                dots[i].className = dots[i].className.replace(" active", "");
+            }
+            slides[slideIndex-1].style.display = "block";
+            dots[slideIndex-1].className += " active";
+            captionText.innerHTML = dots[slideIndex-1].alt;
+            }
+        </script>
+
+
+    </body>
+</html>
+
